@@ -10,7 +10,7 @@ const LandingPage = () => {
         <div className="max-w-7xl mx-auto px-6 py-2">
           <div className="flex items-center justify-between">
             <Link to="/" className="text-2xl font-bold text-accent">
-              MahaVidyalaya
+              MahaNirmaan
             </Link>
             <div className="hidden md:flex items-center space-x-8">
               
@@ -252,7 +252,7 @@ const LandingPage = () => {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <h3 className="font-bold text-lg mb-4">Maharashtra Schools</h3>
+              <h3 className="font-bold text-lg mb-4">MahaNirmaan</h3>
               <p className="text-secondary text-sm">
                 Empowering schools through transparent facility tracking.
               </p>
@@ -283,7 +283,7 @@ const LandingPage = () => {
             </div>
           </div>
           <div className="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-secondary">
-            <p>© 2025 Maharashtra Schools Facility Tracker. All rights reserved.</p>
+            <p>© 2025 MahaNirmaan Facility Tracker. All rights reserved.</p>
           </div>
         </div>
       </footer>

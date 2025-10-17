@@ -5,6 +5,7 @@
 
 /* Custom CSS Variables for Colors */
 @theme {
+/* :root{ */
   --color-dark: #0c2346;
   --color-light: #fbfbfe;
   --color-primary: #19366b;

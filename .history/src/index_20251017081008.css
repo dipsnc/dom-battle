@@ -1,0 +1,44 @@
+/* Leaflet CSS fix */
+@import 'leaflet/dist/leaflet.css';
+@import 'tailwindcss';
+
+
+/* Custom CSS Variables for Colors */
+/* @theme { */
+:root
+  --color-dark: #0c2346;
+  --color-light: #fbfbfe;
+  --color-primary: #19366b;
+  --color-secondary: #a6d7ff;
+  --color-accent: #ffcf4b;
+  --color-verified: #2ecc71;
+  --color-pending: #e74c3c;
+  --color-review: #f39c12;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

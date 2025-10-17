@@ -27,7 +27,7 @@ const Leaderboard = () => {
       <nav className="bg-white shadow-sm border-b px-6 py-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <Link to="/" className="text-2xl font-bold text-primary">
-            MahaVidyalaya
+            MahaNirmaan
           </Link>
           <div className="flex items-center space-x-6">
             <Link to="/explore" className="text-gray-700 hover:text-primary transition-colors">

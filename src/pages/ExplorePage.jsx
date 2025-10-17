@@ -119,7 +119,7 @@ const ExplorePage = () => {
           <div className="flex items-center justify-between">
             <div className="flex items-center">
               <Link to="/" className="text-xl sm:text-2xl font-bold text-primary mr-4 sm:mr-8">
-                MahaVidyalaya
+                MahaNirmaan
               </Link>
               <nav className="hidden md:flex space-x-4 lg:space-x-6">
                 <Link to="/explore" className="text-gray-700 hover:text-primary text-sm lg:text-base">Explore Needs</Link>
@@ -631,7 +631,7 @@ const ExplorePage = () => {
         <div className="container mx-auto px-6 text-center">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
-              <h3 className="font-bold text-lg">Maharashtra Schools</h3>
+              <h3 className="font-bold text-lg">MahaNirmaan</h3>
               <p className="text-secondary text-sm">Transparent. Verified. Impactful.</p>
             </div>
             <div className="flex space-x-4">
@@ -641,7 +641,7 @@ const ExplorePage = () => {
             </div>
           </div>
           <div className="border-t border-gray-700 mt-6 pt-6">
-            <p className="text-sm text-secondary">© 2025 Maharashtra Schools Facility Tracker. Built with ❤️ for better education.</p>
+            <p className="text-sm text-secondary">© 2025 MahaNirmaan Facility Tracker. Built with ❤️ for better education.</p>
           </div>
         </div>
       </footer>
